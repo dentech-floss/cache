@@ -24,7 +24,7 @@ This library builds on proven, battle-tested components:
 ## Installation
 
 ```bash
-go get github.com/dentech-floss/cache@v0.1.3
+go get github.com/dentech-floss/cache@v0.1.4
 ```
 
 ## Quick Start
